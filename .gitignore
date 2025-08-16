@@ -1,0 +1,12 @@
+# Sanal ortam klasörü
+venv/
+
+# Python geçici dosyaları
+_pycache_/
+*.pyc
+
+# Veritabanı dosyası
+db.sqlite3
+
+# Editör ayar dosyaları
+.vscode/
